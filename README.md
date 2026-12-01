@@ -3,7 +3,8 @@
 Code, data splits and results for the paper
 
 > B. Elmas, "Artist-Disjoint Evaluation of Frozen Visual Representations for Art Movement Classification:
-> Pretraining Type, Artist Leakage, and Variability," manuscript submitted for publication, 2026.
+> Pretraining Type, Artist Leakage, and Variability," *Applied Sciences*, vol. 16, no. 22, 11491, 2026.
+> https://doi.org/10.3390/app162211491
 
 Twenty painting movements of WikiArt (65,998 paintings, 936 artists) are classified from frozen features of
 ten image encoders. A small classifier network is trained on the features. It is evaluated on splits in which no
@@ -14,6 +15,10 @@ splits (SSS), both grouped by artist.
 
 - Code, splits and results (this repository, archived on Zenodo): [10.5281/zenodo.23709917](https://doi.org/10.5281/zenodo.23709917)
 - Extracted features: [10.5281/zenodo.23710694](https://doi.org/10.5281/zenodo.23710694)
+
+Since version 1.3.0 the repository also holds the code and results of a follow-up study on the same features and
+splits, "Movement or Artist? Readout-Dependent Separability of Art Movement and Artist Information under Linear
+Erasure in Frozen Visual Representations" (manuscript, 2026): see [`interpretability/`](interpretability/README.md).
 
 ## Contents
 
@@ -30,6 +35,7 @@ analysis/
                                  robustness experiments (Table 11)
   external_validation.py         external validation on National Gallery of Art paintings (Table 12)
   figure3.py, figure4.py         Figures 3 and 4
+interpretability/                scripts interp01–interp14 of the follow-up study (see interpretability/README.md)
 tools/
   clean_info_json.py             normalises feature description files written by older runs of 02B
   run_robustness_experiments.py  runs notebook 03 without class weights, with a linear classifier and with
@@ -48,6 +54,7 @@ results/
   cv/                            one workbook per experiment: Folds, Summary, CM_* (pooled confusion matrices)
   analysis/                      outputs of the analysis scripts
   figures/                       Figures 3 and 4
+  interpretability/              result workbooks and Figures 1–2 of the follow-up study
 ```
 
 The WikiArt images and the National Gallery of Art images are not redistributed. The trained classifiers are not part of this repository.
@@ -212,5 +219,7 @@ subject to their own licences.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper and the Zenodo records: code, splits and results
-(https://doi.org/10.5281/zenodo.23709917) and extracted features (https://doi.org/10.5281/zenodo.23710694).
+See `CITATION.cff`. Please cite the paper (https://doi.org/10.3390/app162211491) and the Zenodo records: code,
+splits and results (https://doi.org/10.5281/zenodo.23709917) and extracted features
+(https://doi.org/10.5281/zenodo.23710694). For the scripts in `interpretability/`, please also cite the follow-up
+study.
