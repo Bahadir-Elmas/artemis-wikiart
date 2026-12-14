@@ -1,5 +1,7 @@
 # Artist-disjoint evaluation of frozen visual representations for art movement classification
 
+Author: Bahadır Elmas
+
 Code, data splits and results for the paper
 
 > B. Elmas, "Artist-Disjoint Evaluation of Frozen Visual Representations for Art Movement Classification:
@@ -17,8 +19,9 @@ splits (SSS), both grouped by artist.
 - Extracted features: [10.5281/zenodo.23710694](https://doi.org/10.5281/zenodo.23710694)
 
 Since version 1.3.0 the repository also holds the code and results of a follow-up study on the same features and
-splits, "Movement or Artist? Readout-Dependent Separability of Art Movement and Artist Information under Linear
-Erasure in Frozen Visual Representations" (manuscript, 2026): see [`interpretability/`](interpretability/README.md).
+splits, "Movement or Artist? Entanglement of Art Movement and Artist Information under Linear Projection in Frozen
+Visual Representations" (manuscript, revised version, 2026): see [`interpretability/`](interpretability/README.md).
+Version 1.4.0 adds the analyses of its revision.
 
 ## Contents
 
@@ -35,7 +38,7 @@ analysis/
                                  robustness experiments (Table 11)
   external_validation.py         external validation on National Gallery of Art paintings (Table 12)
   figure3.py, figure4.py         Figures 3 and 4
-interpretability/                scripts interp01–interp14 of the follow-up study (see interpretability/README.md)
+interpretability/                scripts and analysis plan of the follow-up study (see interpretability/README.md)
 tools/
   clean_info_json.py             normalises feature description files written by older runs of 02B
   run_robustness_experiments.py  runs notebook 03 without class weights, with a linear classifier and with
@@ -50,11 +53,12 @@ data/metadata/
   image_list.csv.gz              the 65,998 paintings (file name, movement, artist, WikiArt style list)
 splits/
   splits_<split mode>_<level>.csv.gz   role of every painting (train / val / test) in each of the 20 splits
+  splits_refit_L20.csv.gz        five additional 10-fold assignments of the follow-up study (splits/README.md)
 results/
   cv/                            one workbook per experiment: Folds, Summary, CM_* (pooled confusion matrices)
   analysis/                      outputs of the analysis scripts
   figures/                       Figures 3 and 4
-  interpretability/              result workbooks and Figures 1–2 of the follow-up study
+  interpretability/              result workbooks and figures of the follow-up study
 ```
 
 The WikiArt images and the National Gallery of Art images are not redistributed. The trained classifiers are not part of this repository.
